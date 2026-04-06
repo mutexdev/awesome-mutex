@@ -1,0 +1,26 @@
+{
+  "skill_name": "ios-designer",
+  "evals": [
+    {
+      "id": 1,
+      "name": "critique-activity-feed",
+      "prompt": "Review the design of this FynAtlas screen and tell me what to improve. I want specific, ranked feedback with concrete changes — not vague suggestions. The design system is already in place (colors, typography, spacing tokens). The file is at /Users/mostafi/Developer/Workspace/fin-project/FynAtlas/FynAtlas/Features/Transactions/ActivityFeedView.swift. Related tokens are at /Users/mostafi/Developer/Workspace/fin-project/FynAtlas/FynAtlas/Core/DesignSystem/ (FynAtlasColor.swift, FynAtlasTypography.swift, FynAtlasSpacing.swift, FynAtlasComponents.swift).",
+      "expected_output": "A ranked critique with rubric scores across Clarity/Hierarchy/Legibility/Motion/Materials/Density/Affordance/Consistency/Accessibility/Delight axes, top 3 issues with concrete fixes (naming specific lines, tokens, or modifiers), and strengths worth keeping. Recommendations should reference existing FynAtlas tokens where applicable.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "spec-weekly-review",
+      "prompt": "I'm designing a new 'Weekly Review' feature for FynAtlas. Every Sunday morning, users see a summary of their week: how much they spent vs. budget, top 3 categories, biggest single expense, an AI-generated insight or nudge, and a quick 'feels good / feels off' reaction. Design the screen — I don't need code yet, just the spec. Target is iOS 26. The app already has an aurora background, rounded typography, and semantic finance colors (fynIncome green, fynExpense red, fynNet purple).",
+      "expected_output": "A design spec covering: screen goal + target, information architecture (what's on/off screen and why), visual hierarchy (1-2-3 primary/secondary/tertiary with justification), layout structure, materials/color/typography/iconography choices, interaction patterns (gestures, motion, haptics), all 5 states (empty/loading/error/partial/success), accessibility notes. Should reference Liquid Glass if appropriate and cite relevant case-study patterns (Copilot's hero chart, CapWords' celebration timing, etc.).",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "build-savings-goal-card",
+      "prompt": "Build me a SwiftUI savings goal progress card for the FynAtlas dashboard. The user sets a goal like 'Save $3,000 for Paris trip by July 2026' and this card shows their progress. It should live inside the existing dashboard scroll view, use FynAtlas design tokens (no hardcoded colors/sizes), support dark mode, respect Dynamic Type, and handle the case where the user is ahead of schedule vs. behind. Make it feel native to iOS 26. FynAtlas tokens live at /Users/mostafi/Developer/Workspace/fin-project/FynAtlas/FynAtlas/Core/DesignSystem/.",
+      "expected_output": "Production SwiftUI code that: uses FynAtlas semantic tokens (fynInk, fynPrimary, fynSurface*, FynSpacing, FynRadius, FynAtlasTypography), monospaced digits for the currency, supports light + dark mode without inversion, handles Dynamic Type (no hardcoded point sizes), has accessibilityLabel/accessibilityValue, respects accessibilityReduceMotion for progress animation, shows 'ahead of schedule' vs 'behind' states visually (not color alone), and includes a brief 'Design decisions' section explaining 3-5 non-obvious choices.",
+      "files": []
+    }
+  ]
+}
